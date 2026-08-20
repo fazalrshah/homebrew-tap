@@ -13,7 +13,7 @@ cask "auto-pause-mac-apps" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Auto Pause Mac Apps.app"
 
