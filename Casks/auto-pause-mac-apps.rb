@@ -1,6 +1,6 @@
 cask "auto-pause-mac-apps" do
-  version "1.2.0"
-  sha256 "e6b34446847d65a1696059ebd713f5c5d253e3e268a9624b3ca28048dcc8af92"
+  version "1.3.0"
+  sha256 "98658f3c77b25999923350a7ecf1e0cb934e93613a58f330845b62eb7a63b064"
 
   url "https://github.com/fazalrshah/auto-pause-mac-apps/releases/download/v#{version}/AutoPauseMacApps-#{version}.dmg",
       verified: "github.com/fazalrshah/auto-pause-mac-apps/"
